@@ -1,4 +1,4 @@
-package com.eduplus.eduplus;
+package com.eduplus;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
